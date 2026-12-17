@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-17T20:30:25Z",
+    "generated_at": "2026-12-17T23:50:42Z",
     "category_order": [
       "Bangla News",
       "Sports",
@@ -32,15 +32,15 @@
       "Others": 15
     },
     "stream_status": {
-      "ok": 85,
-      "fail": 39,
+      "ok": 84,
+      "fail": 40,
       "unverified": 0
     },
     "validation": {
       "enabled": true,
       "candidates": 123,
       "checked": 123,
-      "failed": 39,
+      "failed": 40,
       "skipped_time_budget": 0,
       "network_anomaly": false
     },
@@ -130,12 +130,12 @@
           "original_tvg_name": "",
           "status": "fail",
           "reason": "connection_error: ConnectionError",
-          "latency_ms": 22539,
+          "latency_ms": 22572,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
           "last_ok": null,
-          "fail_count": 65
+          "fail_count": 66
         }
       ]
     },
@@ -163,12 +163,12 @@
           "original_tvg_name": "",
           "status": "fail",
           "reason": "ssl_error",
-          "latency_ms": 71,
+          "latency_ms": 239,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
           "last_ok": null,
-          "fail_count": 65
+          "fail_count": 66
         }
       ]
     },
@@ -198,11 +198,11 @@
           "original_tvg_name": "",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 834,
+          "latency_ms": 764,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         },
         {
@@ -220,11 +220,11 @@
           "original_tvg_name": "Ekushey TV (480p)",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 2015,
+          "latency_ms": 1919,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -253,11 +253,11 @@
           "original_tvg_name": "",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 475,
+          "latency_ms": 540,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -286,12 +286,12 @@
           "original_tvg_name": "",
           "status": "fail",
           "reason": "http_404_not_found",
-          "latency_ms": 585,
+          "latency_ms": 494,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
           "last_ok": "2026-12-15T06:23:56Z",
-          "fail_count": 7
+          "fail_count": 8
         }
       ]
     },
@@ -319,12 +319,12 @@
           "original_tvg_name": "",
           "status": "fail",
           "reason": "connection_error: ConnectionError",
-          "latency_ms": 22529,
+          "latency_ms": 22541,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
           "last_ok": null,
-          "fail_count": 65
+          "fail_count": 66
         }
       ]
     },
@@ -352,12 +352,12 @@
           "original_tvg_name": "",
           "status": "fail",
           "reason": "connection_error: ConnectionError",
-          "latency_ms": 5238,
+          "latency_ms": 5315,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
           "last_ok": null,
-          "fail_count": 65
+          "fail_count": 66
         },
         {
           "url": "https://s1.itcnbd.live/T-Sports-HD/tracks-v1a1/mono.m3u8",
@@ -372,12 +372,12 @@
           "original_tvg_name": "",
           "status": "fail",
           "reason": "http_403_access_restricted",
-          "latency_ms": 785,
+          "latency_ms": 976,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
           "last_ok": null,
-          "fail_count": 65
+          "fail_count": 66
         },
         {
           "url": "https://rangdhonulive.samiulislamabhi.workers.dev/TSportsSD/tracks-v1a1/mono.ts.m3u8",
@@ -392,12 +392,12 @@
           "original_tvg_name": "",
           "status": "fail",
           "reason": "http_451",
-          "latency_ms": 52,
+          "latency_ms": 81,
           "first_seen": "2026-11-26T14:16:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
           "last_ok": "2026-12-08T10:29:25Z",
-          "fail_count": 18
+          "fail_count": 19
         },
         {
           "url": "https://ay-obiram.emonsa4.workers.dev/t-sports-hd.m3u8",
@@ -412,12 +412,12 @@
           "original_tvg_name": "",
           "status": "fail",
           "reason": "http_403_access_restricted",
-          "latency_ms": 159,
+          "latency_ms": 326,
           "first_seen": "2026-11-30T13:13:09Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
           "last_ok": null,
-          "fail_count": 35
+          "fail_count": 36
         }
       ]
     },
@@ -445,11 +445,11 @@
           "original_tvg_name": "",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 562,
+          "latency_ms": 549,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -478,12 +478,12 @@
           "original_tvg_name": "",
           "status": "fail",
           "reason": "timeout",
-          "latency_ms": 22567,
+          "latency_ms": 22593,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
           "last_ok": null,
-          "fail_count": 65
+          "fail_count": 66
         }
       ]
     },
@@ -511,12 +511,12 @@
           "original_tvg_name": "",
           "status": "fail",
           "reason": "timeout",
-          "latency_ms": 35429,
+          "latency_ms": 35226,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
           "last_ok": null,
-          "fail_count": 65
+          "fail_count": 66
         }
       ]
     },
@@ -544,12 +544,12 @@
           "original_tvg_name": "",
           "status": "fail",
           "reason": "timeout",
-          "latency_ms": 22602,
+          "latency_ms": 22611,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
           "last_ok": null,
-          "fail_count": 65
+          "fail_count": 66
         }
       ]
     },
@@ -580,11 +580,11 @@
           "original_tvg_name": "Boishakhi TV",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 697,
+          "latency_ms": 655,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -614,11 +614,11 @@
           "original_tvg_name": "Channel S",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 582,
+          "latency_ms": 5802,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -647,11 +647,11 @@
           "original_tvg_name": "",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 655,
+          "latency_ms": 2579,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -680,12 +680,12 @@
           "original_tvg_name": "",
           "status": "fail",
           "reason": "http_404_not_found",
-          "latency_ms": 1068,
+          "latency_ms": 1099,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
           "last_ok": null,
-          "fail_count": 65
+          "fail_count": 66
         }
       ]
     },
@@ -713,11 +713,11 @@
           "original_tvg_name": "",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 112,
+          "latency_ms": 175,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -746,12 +746,12 @@
           "original_tvg_name": "",
           "status": "fail",
           "reason": "http_404_not_found",
-          "latency_ms": 292,
+          "latency_ms": 354,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
           "last_ok": null,
-          "fail_count": 65
+          "fail_count": 66
         }
       ]
     },
@@ -779,12 +779,12 @@
           "original_tvg_name": "",
           "status": "fail",
           "reason": "http_404_not_found",
-          "latency_ms": 601,
+          "latency_ms": 1094,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
           "last_ok": null,
-          "fail_count": 65
+          "fail_count": 66
         }
       ]
     },
@@ -812,11 +812,11 @@
           "original_tvg_name": "",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 457,
+          "latency_ms": 480,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -845,11 +845,11 @@
           "original_tvg_name": "",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 1249,
+          "latency_ms": 1481,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -878,12 +878,12 @@
           "original_tvg_name": "",
           "status": "fail",
           "reason": "timeout",
-          "latency_ms": 22551,
+          "latency_ms": 22596,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
           "last_ok": null,
-          "fail_count": 65
+          "fail_count": 66
         }
       ]
     },
@@ -911,11 +911,11 @@
           "original_tvg_name": "",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 640,
+          "latency_ms": 670,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -947,11 +947,11 @@
           "original_tvg_name": "Rajdhani TV (1080p)",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 1106,
+          "latency_ms": 1283,
           "first_seen": "2026-12-03T19:52:47Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         },
         {
@@ -967,11 +967,11 @@
           "original_tvg_name": "Rajdhani TV (1080p)",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 1024,
+          "latency_ms": 1210,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -1000,12 +1000,12 @@
           "original_tvg_name": "",
           "status": "fail",
           "reason": "timeout",
-          "latency_ms": 22559,
+          "latency_ms": 22551,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
           "last_ok": null,
-          "fail_count": 65
+          "fail_count": 66
         }
       ]
     },
@@ -1034,11 +1034,11 @@
           "original_tvg_name": "Thikana",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 3394,
+          "latency_ms": 2364,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -1067,12 +1067,12 @@
           "original_tvg_name": "",
           "status": "fail",
           "reason": "http_403_access_restricted",
-          "latency_ms": 44,
+          "latency_ms": 81,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
           "last_ok": null,
-          "fail_count": 65
+          "fail_count": 66
         }
       ]
     },
@@ -1100,12 +1100,12 @@
           "original_tvg_name": "ABC 7 Bay",
           "status": "fail",
           "reason": "http_404_not_found",
-          "latency_ms": 32,
+          "latency_ms": 421,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
           "last_ok": null,
-          "fail_count": 65
+          "fail_count": 66
         }
       ]
     },
@@ -1133,11 +1133,11 @@
           "original_tvg_name": "ABN",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 81,
+          "latency_ms": 134,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -1166,11 +1166,11 @@
           "original_tvg_name": "AccuWeather",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 273,
+          "latency_ms": 2627,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -1199,11 +1199,11 @@
           "original_tvg_name": "Awaaz India",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 794,
+          "latency_ms": 674,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -1232,12 +1232,12 @@
           "original_tvg_name": "",
           "status": "fail",
           "reason": "http_404_not_found",
-          "latency_ms": 686,
+          "latency_ms": 1597,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
           "last_ok": null,
-          "fail_count": 65
+          "fail_count": 66
         }
       ]
     },
@@ -1265,12 +1265,12 @@
           "original_tvg_name": "BEK TV News",
           "status": "fail",
           "reason": "http_421",
-          "latency_ms": 183,
+          "latency_ms": 309,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
           "last_ok": "2026-12-16T14:05:44Z",
-          "fail_count": 5
+          "fail_count": 6
         }
       ]
     },
@@ -1298,11 +1298,11 @@
           "original_tvg_name": "Discover Pikstan",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 478,
+          "latency_ms": 509,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -1332,11 +1332,11 @@
           "original_tvg_name": "DW News",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 46,
+          "latency_ms": 380,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -1365,11 +1365,11 @@
           "original_tvg_name": "Fox Weather",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 289,
+          "latency_ms": 302,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -1398,11 +1398,11 @@
           "original_tvg_name": "India Today",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 1972,
+          "latency_ms": 2869,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -1431,12 +1431,12 @@
           "original_tvg_name": "Iran Press",
           "status": "fail",
           "reason": "connection_error: ConnectionError",
-          "latency_ms": 5063,
+          "latency_ms": 6996,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
           "last_ok": null,
-          "fail_count": 65
+          "fail_count": 66
         }
       ]
     },
@@ -1464,11 +1464,11 @@
           "original_tvg_name": "News Nation",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 750,
+          "latency_ms": 737,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -1497,11 +1497,11 @@
           "original_tvg_name": "",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 63,
+          "latency_ms": 78,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -1530,12 +1530,12 @@
           "original_tvg_name": "Sky News Weather",
           "status": "fail",
           "reason": "http_404_not_found",
-          "latency_ms": 222,
+          "latency_ms": 553,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
           "last_ok": "2026-12-07T23:41:14Z",
-          "fail_count": 19
+          "fail_count": 20
         }
       ]
     },
@@ -1564,12 +1564,12 @@
           "original_tvg_name": "Star News",
           "status": "fail",
           "reason": "http_403_access_restricted",
-          "latency_ms": 988,
+          "latency_ms": 984,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
           "last_ok": null,
-          "fail_count": 65
+          "fail_count": 66
         }
       ]
     },
@@ -1597,11 +1597,11 @@
           "original_tvg_name": "TRT World",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 167,
+          "latency_ms": 892,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -1630,11 +1630,11 @@
           "original_tvg_name": "Weather SPY",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 80,
+          "latency_ms": 206,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -1663,11 +1663,11 @@
           "original_tvg_name": "Wion",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 963,
+          "latency_ms": 641,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -1696,11 +1696,11 @@
           "original_tvg_name": "Bahrain Sports 1",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 906,
+          "latency_ms": 902,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -1731,12 +1731,12 @@
           "original_tvg_name": "Bein Sports 1",
           "status": "fail",
           "reason": "http_403_access_restricted",
-          "latency_ms": 274,
+          "latency_ms": 302,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
           "last_ok": null,
-          "fail_count": 65
+          "fail_count": 66
         }
       ]
     },
@@ -1764,11 +1764,11 @@
           "original_tvg_name": "Bein Sports Extra 2",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 53,
+          "latency_ms": 114,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -1798,12 +1798,12 @@
           "original_tvg_name": "Bleav Football",
           "status": "fail",
           "reason": "http_404_not_found",
-          "latency_ms": 29,
+          "latency_ms": 316,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
           "last_ok": null,
-          "fail_count": 65
+          "fail_count": 66
         }
       ]
     },
@@ -1833,12 +1833,12 @@
           "original_tvg_name": "DD Sports",
           "status": "fail",
           "reason": "http_404_not_found",
-          "latency_ms": 826,
+          "latency_ms": 725,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
           "last_ok": null,
-          "fail_count": 65
+          "fail_count": 66
         }
       ]
     },
@@ -1867,11 +1867,11 @@
           "original_tvg_name": "FIFA+",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 124,
+          "latency_ms": 461,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -1901,11 +1901,11 @@
           "original_tvg_name": "Goal TV",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 1211,
+          "latency_ms": 1569,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -1934,11 +1934,11 @@
           "original_tvg_name": "Horse & Country",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 98,
+          "latency_ms": 342,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -1967,11 +1967,11 @@
           "original_tvg_name": "KTV Sport Plus",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 821,
+          "latency_ms": 371,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -2000,11 +2000,11 @@
           "original_tvg_name": "More Then Sports TV",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 1230,
+          "latency_ms": 1413,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -2033,11 +2033,11 @@
           "original_tvg_name": "MTRSPT",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 274,
+          "latency_ms": 431,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -2066,11 +2066,11 @@
           "original_tvg_name": "NBC Sports",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 51,
+          "latency_ms": 98,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -2100,11 +2100,11 @@
           "original_tvg_name": "Oman Sports TV",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 637,
+          "latency_ms": 607,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -2133,11 +2133,11 @@
           "original_tvg_name": "speed sports 1",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 69,
+          "latency_ms": 206,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -2166,11 +2166,11 @@
           "original_tvg_name": "Sports First TV",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 372,
+          "latency_ms": 278,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -2199,11 +2199,11 @@
           "original_tvg_name": "Sports Fishing TV",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 503,
+          "latency_ms": 700,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -2232,11 +2232,11 @@
           "original_tvg_name": "",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 153,
+          "latency_ms": 265,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -2265,12 +2265,12 @@
           "original_tvg_name": "",
           "status": "fail",
           "reason": "connection_error: ConnectionError",
-          "latency_ms": 4535,
+          "latency_ms": 4667,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
           "last_ok": null,
-          "fail_count": 65
+          "fail_count": 66
         }
       ]
     },
@@ -2298,11 +2298,11 @@
           "original_tvg_name": "Trace Sport",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 427,
+          "latency_ms": 856,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -2331,11 +2331,11 @@
           "original_tvg_name": "Willow Extra",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 1085,
+          "latency_ms": 1142,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -2364,11 +2364,11 @@
           "original_tvg_name": "WOF 1",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 480,
+          "latency_ms": 867,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -2397,11 +2397,11 @@
           "original_tvg_name": "Xtrem Sports",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 564,
+          "latency_ms": 885,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -2430,11 +2430,11 @@
           "original_tvg_name": "DD Bangla",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 520,
+          "latency_ms": 566,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -2466,11 +2466,11 @@
           "original_tvg_name": "Deshi TV (720p)",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 644,
+          "latency_ms": 366,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -2499,11 +2499,11 @@
           "original_tvg_name": "Enter 10 Bangla",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 1234,
+          "latency_ms": 1369,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -2532,12 +2532,12 @@
           "original_tvg_name": "Geo ENT",
           "status": "fail",
           "reason": "http_404_not_found",
-          "latency_ms": 27,
+          "latency_ms": 118,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
           "last_ok": null,
-          "fail_count": 65
+          "fail_count": 66
         }
       ]
     },
@@ -2565,11 +2565,11 @@
           "original_tvg_name": "R Plus",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 1641,
+          "latency_ms": 1268,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -2599,11 +2599,11 @@
           "original_tvg_name": "Rongeen TV",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 1438,
+          "latency_ms": 1364,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         },
         {
@@ -2619,11 +2619,11 @@
           "original_tvg_name": "Rongeen TV",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 1200,
+          "latency_ms": 1123,
           "first_seen": "2026-12-12T11:47:04Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -2652,11 +2652,11 @@
           "original_tvg_name": "Sananda TV",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 831,
+          "latency_ms": 835,
           "first_seen": "2026-12-13T04:08:44Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -2686,12 +2686,12 @@
           "original_tvg_name": "Sony ATTH",
           "status": "fail",
           "reason": "ssl_error",
-          "latency_ms": 46,
+          "latency_ms": 92,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
           "last_ok": null,
-          "fail_count": 65
+          "fail_count": 66
         }
       ]
     },
@@ -2719,11 +2719,11 @@
           "original_tvg_name": "",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 100,
+          "latency_ms": 312,
           "first_seen": "2026-11-24T06:52:03Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -2752,11 +2752,11 @@
           "original_tvg_name": "TV9 Bangla",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 928,
+          "latency_ms": 1786,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -2785,11 +2785,11 @@
           "original_tvg_name": "",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 71,
+          "latency_ms": 166,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -2818,12 +2818,12 @@
           "original_tvg_name": "Zee Bangla Sonar",
           "status": "fail",
           "reason": "connection_error: ConnectionError",
-          "latency_ms": 4517,
+          "latency_ms": 4687,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
           "last_ok": null,
-          "fail_count": 65
+          "fail_count": 66
         }
       ]
     },
@@ -2851,11 +2851,11 @@
           "original_tvg_name": "Action Hollywood Movies",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 1016,
+          "latency_ms": 1901,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -2884,11 +2884,11 @@
           "original_tvg_name": "Bhojpuri Cinema",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 1283,
+          "latency_ms": 245,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -2917,11 +2917,11 @@
           "original_tvg_name": "Cowboy Movie Channel",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 1110,
+          "latency_ms": 871,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -2950,11 +2950,11 @@
           "original_tvg_name": "",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 834,
+          "latency_ms": 934,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -2983,11 +2983,11 @@
           "original_tvg_name": "Movie Sphere",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 76,
+          "latency_ms": 380,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -3016,12 +3016,12 @@
           "original_tvg_name": "Rakuten Movies",
           "status": "fail",
           "reason": "http_404_not_found",
-          "latency_ms": 215,
+          "latency_ms": 300,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
           "last_ok": null,
-          "fail_count": 65
+          "fail_count": 66
         }
       ]
     },
@@ -3049,11 +3049,11 @@
           "original_tvg_name": "",
           "status": "ok",
           "reason": "raw_stream_bytes_ok",
-          "latency_ms": 200,
+          "latency_ms": 222,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -3082,11 +3082,11 @@
           "original_tvg_name": "30A Music",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 1093,
+          "latency_ms": 1863,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -3115,12 +3115,12 @@
           "original_tvg_name": "",
           "status": "fail",
           "reason": "http_404_not_found",
-          "latency_ms": 341,
+          "latency_ms": 455,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
           "last_ok": null,
-          "fail_count": 65
+          "fail_count": 66
         }
       ]
     },
@@ -3148,11 +3148,11 @@
           "original_tvg_name": "Hindi Hits HD",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 341,
+          "latency_ms": 347,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -3181,12 +3181,12 @@
           "original_tvg_name": "",
           "status": "fail",
           "reason": "connection_error: ConnectionError",
-          "latency_ms": 4516,
+          "latency_ms": 4607,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
           "last_ok": null,
-          "fail_count": 65
+          "fail_count": 66
         }
       ]
     },
@@ -3214,12 +3214,12 @@
           "original_tvg_name": "Music India",
           "status": "fail",
           "reason": "http_404_not_found",
-          "latency_ms": 747,
+          "latency_ms": 657,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
           "last_ok": null,
-          "fail_count": 65
+          "fail_count": 66
         }
       ]
     },
@@ -3247,11 +3247,11 @@
           "original_tvg_name": "Music TV",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 6934,
+          "latency_ms": 708,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -3280,11 +3280,11 @@
           "original_tvg_name": "TNT Music",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 1180,
+          "latency_ms": 1292,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -3313,11 +3313,11 @@
           "original_tvg_name": "",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 819,
+          "latency_ms": 874,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -3346,11 +3346,11 @@
           "original_tvg_name": "Dios Te Ve Kids",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 61,
+          "latency_ms": 98,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -3379,12 +3379,12 @@
           "original_tvg_name": "Kids Pang TV",
           "status": "fail",
           "reason": "connection_error: ConnectionError",
-          "latency_ms": 4509,
+          "latency_ms": 4853,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
           "last_ok": null,
-          "fail_count": 65
+          "fail_count": 66
         }
       ]
     },
@@ -3413,12 +3413,12 @@
           "original_tvg_name": "PBS Kids",
           "status": "fail",
           "reason": "playlist_has_no_segments",
-          "latency_ms": 54,
+          "latency_ms": 163,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
           "last_ok": null,
-          "fail_count": 65
+          "fail_count": 66
         }
       ]
     },
@@ -3446,11 +3446,11 @@
           "original_tvg_name": "TVCARiB Kids & Teens",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 227,
+          "latency_ms": 267,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -3479,11 +3479,11 @@
           "original_tvg_name": "Adventure Earth",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 80,
+          "latency_ms": 231,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -3512,11 +3512,11 @@
           "original_tvg_name": "",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 1197,
+          "latency_ms": 1389,
           "first_seen": "2026-11-24T06:52:03Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -3545,11 +3545,11 @@
           "original_tvg_name": "Persiana Travel",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 362,
+          "latency_ms": 495,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -3578,11 +3578,11 @@
           "original_tvg_name": "4k Travel",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 863,
+          "latency_ms": 595,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -3611,11 +3611,11 @@
           "original_tvg_name": "Travel XP",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 146,
+          "latency_ms": 301,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -3644,11 +3644,11 @@
           "original_tvg_name": "Wild TV",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 192,
+          "latency_ms": 371,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -3677,11 +3677,11 @@
           "original_tvg_name": "",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 89,
+          "latency_ms": 162,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -3710,12 +3710,12 @@
           "original_tvg_name": "",
           "status": "fail",
           "reason": "http_403_access_restricted",
-          "latency_ms": 51,
+          "latency_ms": 126,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
           "last_ok": null,
-          "fail_count": 65
+          "fail_count": 66
         }
       ]
     },
@@ -3743,11 +3743,11 @@
           "original_tvg_name": "",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 582,
+          "latency_ms": 5802,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -3776,12 +3776,12 @@
           "original_tvg_name": "Channel Win",
           "status": "fail",
           "reason": "http_404_not_found",
-          "latency_ms": 763,
+          "latency_ms": 714,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
           "last_ok": null,
-          "fail_count": 65
+          "fail_count": 66
         }
       ]
     },
@@ -3807,14 +3807,14 @@
           "original_logo": "https://s3.aynaott.com/storage/14a329b450239b9a4beaa4953c33367b",
           "original_tvg_id": "00d97c7a-dda7-410e-9081-8b0e5b51e1f0",
           "original_tvg_name": "CMAC TV",
-          "status": "ok",
-          "reason": "hls_segment_ok",
-          "latency_ms": 551,
+          "status": "fail",
+          "reason": "http_403_access_restricted",
+          "latency_ms": 137,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
           "last_ok": "2026-12-17T20:30:25Z",
-          "fail_count": 0
+          "fail_count": 1
         }
       ]
     },
@@ -3842,11 +3842,11 @@
           "original_tvg_name": "Court TV",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 255,
+          "latency_ms": 524,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -3875,11 +3875,11 @@
           "original_tvg_name": "InTravel",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 486,
+          "latency_ms": 660,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -3908,11 +3908,11 @@
           "original_tvg_name": "OAN",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 345,
+          "latency_ms": 362,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -3941,11 +3941,11 @@
           "original_tvg_name": "Pardesi TV",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 125,
+          "latency_ms": 192,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -3974,11 +3974,11 @@
           "original_tvg_name": "",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 1403,
+          "latency_ms": 1489,
           "first_seen": "2026-11-24T06:52:03Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -4007,11 +4007,11 @@
           "original_tvg_name": "Persiana Korea",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 379,
+          "latency_ms": 550,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -4040,11 +4040,11 @@
           "original_tvg_name": "Power Turk",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 2561,
+          "latency_ms": 1827,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -4073,12 +4073,12 @@
           "original_tvg_name": "RTV Islam",
           "status": "fail",
           "reason": "http_404_not_found",
-          "latency_ms": 478,
+          "latency_ms": 499,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
           "last_ok": null,
-          "fail_count": 65
+          "fail_count": 66
         }
       ]
     },
@@ -4106,11 +4106,11 @@
           "original_tvg_name": "TBS",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 1808,
+          "latency_ms": 2213,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
@@ -4139,11 +4139,11 @@
           "original_tvg_name": "World War TV",
           "status": "ok",
           "reason": "hls_segment_ok",
-          "latency_ms": 604,
+          "latency_ms": 843,
           "first_seen": "2026-11-20T17:10:12Z",
-          "last_seen": "2026-12-17T20:30:25Z",
-          "last_checked": "2026-12-17T20:30:25Z",
-          "last_ok": "2026-12-17T20:30:25Z",
+          "last_seen": "2026-12-17T23:50:42Z",
+          "last_checked": "2026-12-17T23:50:42Z",
+          "last_ok": "2026-12-17T23:50:42Z",
           "fail_count": 0
         }
       ]
